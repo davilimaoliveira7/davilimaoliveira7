@@ -80,20 +80,6 @@ me = DaviOliveira()
 
 ---
 
-## Projetos em Destaque
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| **[Apex Reports](https://apexreports.davioliveira.tech/demo/)** | Dados do Meta Ads conciliados e transformados em KPIs e relatórios PDF, com IA conferida por código. Em produção, com mais de 3 mil testes. | Python · Django · PostgreSQL · OpenAI |
-| **[Pipeline ETL com Airflow](https://github.com/davilimaoliveira7/data_science_projects/tree/HEAD/workflow_automate_pipeline_airflow)** | Coleta agendada do clima de 10 cidades por API, com retentativas, transformação e carga em banco. | Airflow · Python · Docker |
-| **[Data warehouse de e-commerce](https://github.com/davilimaoliveira7/data_science_projects/tree/HEAD/cases_studies_business_analytics_machine_learning/ecommerce_analytics_model)** | Modelo estrela com cargas em PL/pgSQL, view materializada e auditoria por trigger, com dados simulados. | PostgreSQL · PL/pgSQL · Docker |
-| **[Análise geoespacial](https://github.com/davilimaoliveira7/data_science_projects/tree/HEAD/geospatial_duckdb_analytics)** | SQL espacial sobre 6,4 milhões de edifícios do Ceará, lidos de GeoParquet no S3. | DuckDB · GeoPandas |
-| **[Atalho Prancheta](https://github.com/davilimaoliveira7/atalho-prancheta)** | Encurtador de links open source com destino editável, QR Code e métricas de cliques. 280 testes automatizados. | Django · DRF · PostgreSQL · Redis |
-
-> Mais projetos e detalhes em [davioliveira.tech](https://davioliveira.tech)
-
----
-
 ## Conecte-se Comigo
 
 <div align="center">
